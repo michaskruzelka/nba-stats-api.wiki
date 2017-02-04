@@ -2,5 +2,5 @@
 
 | Endpoint                  |  Arguments                            |
 |:--------------------------|:--------------------------------------|
-| drafthistory              | \<LeagueID\>, [Season], [TeamID], [RoundNum], [RoundPick], [OverallPick], [TopX], [College] |
+| [drafthistory](https://github.com/michaskruzelka/nba-stats-api/wiki/drafthistory)              | \<LeagueID\>, [Season], [TeamID], [RoundNum], [RoundPick], [OverallPick], [TopX], [College] |
 | franchisehistory          | \<LeagueID\>
