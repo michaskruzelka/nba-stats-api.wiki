@@ -50,6 +50,9 @@ $api = Api::instance();
 $resource = $api->draftHistory();
 // ABA draft history
 $resource = $api->draftHistory('01');
+// or
+$leagues = Constants::LEAGUES;
+$resource = $api->draftHistory($leagues['ABA']);
 // 2003 Draft, 2nd round
 $resource = $api->draftHistory(null, 2003, null, 2);
 // Miami Heat Draft History
