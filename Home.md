@@ -2,4 +2,4 @@
 
 | Endpoint                  |  Arguments                            |
 |:--------------------------|:--------------------------------------|
-| drafthistory              | <LeagueID>, [Season], [TeamID], [RoundNum],, [RoundPick], [OverallPick], [TopX], [College] |
+| drafthistory              | <<LeagueID>>, [Season], [TeamID], [RoundNum],, [RoundPick], [OverallPick], [TopX], [College] |
