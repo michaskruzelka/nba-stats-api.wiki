@@ -1,7 +1,7 @@
 ## drafthistory
 
 #### Arguments:
-  * LeagueID - Required
+  * LeagueID - <span class="red">\<required\></span>
   * WestPlayer1
   * WestPlayer2
   * WestPlayer3
