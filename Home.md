@@ -1,3 +1,5 @@
-## Welcome to the nba-stats-api wiki!
+## Endpoints
 
-
+| Endpoint                  |  Arguments                            |
+|:--------------------------|:--------------------------------------|
+| drafthistory              | <LeagueID>, [Season], [TeamID], [RoundNum],, [RoundPick], [OverallPick], [TopX], [College] |
