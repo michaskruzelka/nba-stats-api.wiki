@@ -1,10 +1,44 @@
-## drafthistory
+# drafthistory
 
-#### Arguments:
-  * LeagueID - <span class="red">\<required\></span>
-  * WestPlayer1
-  * WestPlayer2
-  * WestPlayer3
-  * WestPlayer4
-  * WestPlayer5
-  * EastPlayer1
+### Arguments:
+
+  * LeagueID (string)
+```diff
+- required
+Values: '00' (NBA), '01' (ABA)
+```
+  * Season (string | integer)
+```diff
++ optional
+Supported format: '2003' (^\d{4}$)
+```
+  * TeamID (string | integer)
+```diff
++ optional
+```
+  * RoundNum (string | integer)
+```diff
++ optional
+Values: 1, 2
+```
+  * RoundPick (string | integer)
+```diff
++ optional
+Values: 1, 2, ..., 30
+```
+  * OverallPick (string | integer)
+```diff
++ optional
+Values: 1, 2, ..., 60
+```
+  * TopX (string)
+```diff
++ optional
+```
+  * College (string)
+```diff
++ optional
+```
+
+### Code examples
+```php
