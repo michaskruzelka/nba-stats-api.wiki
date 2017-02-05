@@ -28,7 +28,7 @@ $fh = $resource->getFranchiseHistory();
 // Boston Celtics Franchise History
 $teams = Constants::TEAMS;
 $bostonId = $teams['BOS']['id'];
-$bostonFh = $resource->getFranchiseHistoryByTeamId($miamiId);
+$bostonFh = $resource->getFranchiseHistoryByTeamId($bostonId);
 // or
 $bostonFh = $resource->getFranchiseHistoryByTeamCity('Boston');
 // or
