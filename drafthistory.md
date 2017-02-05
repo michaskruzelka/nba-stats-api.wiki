@@ -49,8 +49,6 @@ $api = Api::instance();
 // No request arguments (NBA draft history)
 $resource = $api->draftHistory();
 // ABA draft history
-$resource = $api->draftHistory('01');
-// or
 $leagues = Constants::LEAGUES;
 $resource = $api->draftHistory($leagues['ABA']);
 // 2003 Draft, 2nd round
