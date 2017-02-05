@@ -119,39 +119,6 @@ array(5) {
   }
   [2]=>
   array(15) {
-    ["LEAGUE_ID"]=>
-    string(2) "00"
-    ["TEAM_ID"]=>
-    int(1610612740)
-    ["TEAM_CITY"]=>
-    string(11) "New Orleans"
-    ["TEAM_NAME"]=>
-    string(8) "Pelicans"
-    ["START_YEAR"]=>
-    string(4) "2013"
-    ["END_YEAR"]=>
-    string(4) "2016"
-    ["YEARS"]=>
-    int(4)
-    ["GAMES"]=>
-    int(297)
-    ["WINS"]=>
-    int(128)
-    ["LOSSES"]=>
-    int(169)
-    ["WIN_PCT"]=>
-    float(0.43)
-    ["PO_APPEARANCES"]=>
-    int(1)
-    ["DIV_TITLES"]=>
-    int(0)
-    ["CONF_TITLES"]=>
-    int(0)
-    ["LEAGUE_TITLES"]=>
-    int(0)
-  }
-  [3]=>
-  array(15) {
     ...
   }
   ...
@@ -228,39 +195,6 @@ array(15) {
     int(1)
   }
   [2]=>
-  array(15) {
-    ["LEAGUE_ID"]=>
-    string(2) "00"
-    ["TEAM_ID"]=>
-    int(1610610025)
-    ["TEAM_CITY"]=>
-    string(7) "Chicago"
-    ["TEAM_NAME"]=>
-    string(5) "Stags"
-    ["START_YEAR"]=>
-    string(4) "1946"
-    ["END_YEAR"]=>
-    string(4) "1949"
-    ["YEARS"]=>
-    int(4)
-    ["GAMES"]=>
-    int(240)
-    ["WINS"]=>
-    int(147)
-    ["LOSSES"]=>
-    int(93)
-    ["WIN_PCT"]=>
-    float(0.612)
-    ["PO_APPEARANCES"]=>
-    int(4)
-    ["DIV_TITLES"]=>
-    int(1)
-    ["CONF_TITLES"]=>
-    int(0)
-    ["LEAGUE_TITLES"]=>
-    int(0)
-  }
-  [3]=>
   array(15) {
     ...
   }
