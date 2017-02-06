@@ -5,7 +5,7 @@
   * LeagueID (string)
 ```diff
 - required (default = '00')
-Values: '00' (NBA), '10' (WNBA), '20' (D-League)
+Values: '00' (NBA), '01' (ABA), '10' (WNBA), '20' (D-League)
 ```
 
 ### Code Examples
