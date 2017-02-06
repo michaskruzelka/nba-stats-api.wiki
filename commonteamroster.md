@@ -4,7 +4,7 @@
 
   * TeamID
 ```diff
-+ required
+- required
 ```
   * Season (string)
 ```diff
