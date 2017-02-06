@@ -11,3 +11,4 @@
 | [draftcombinestats](https://github.com/michaskruzelka/nba-stats-api/wiki/draftcombinestats) | \<LeagueID\>, \<SeasonYear\> |
 | [commonteamyears](https://github.com/michaskruzelka/nba-stats-api/wiki/commonteamyears) | \<LeagueID\>|
 | [commonallplayers](https://github.com/michaskruzelka/nba-stats-api/wiki/commonallplayers) | \<LeagueID\>, \<Season\>, \<IsOnlyCurrentSeason\>|
+| [commonplayerinfo](https://github.com/michaskruzelka/nba-stats-api/wiki/commonplayerinfo) | \<PlayerID\>|
