@@ -27,11 +27,11 @@ $resource = $api->draftCombineStats(null, '2015-16');
 // Raw data
 $raw = $resource->getResultSets();
 // Entire result set, no filters
-$results = $resource->getResults();
+$results = $resource->getDraftCombineStats();
 // Carmelo Anthony
-$results = $resource->getResultsByPlayerName('Carmelo Anthony');
+$results = $resource->getDraftCombineStatsByPlayerName('Carmelo Anthony');
 // Shooting Guard position
-$results = $resource->getResultsByPosition('SG');
+$results = $resource->getDraftCombineStatsByPosition('SG');
 // Other positions: PG (Point Guard), SF (Small Forward), PF (Power Forward), C (Center), SF-PF, PF-SF, PG-SG, SG-SF, SG-PG, C-PF, etc...
 ```
 
