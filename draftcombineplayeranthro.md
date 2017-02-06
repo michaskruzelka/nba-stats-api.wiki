@@ -39,60 +39,6 @@ $results = $resource->getResultsByPosition('SG');
 ```php
 array(1) {
   [0]=>
-  array(30) {
-    ["TEMP_PLAYER_ID"]=>
-    NULL
-    ["PLAYER_ID"]=>
-    int(2546)
-    ["FIRST_NAME"]=>
-    string(7) "Carmelo"
-    ["LAST_NAME"]=>
-    string(7) "Anthony"
-    ["PLAYER_NAME"]=>
-    string(15) "Carmelo Anthony"
-    ["POSITION"]=>
-    string(2) "SF"
-    ["OFF_DRIB_FIFTEEN_BREAK_LEFT_MADE"]=>
-    NULL
-    ["OFF_DRIB_FIFTEEN_BREAK_LEFT_ATTEMPT"]=>
-    NULL
-    ["OFF_DRIB_FIFTEEN_BREAK_LEFT_PCT"]=>
-    NULL
-    ["OFF_DRIB_FIFTEEN_TOP_KEY_MADE"]=>
-    NULL
-    ["OFF_DRIB_FIFTEEN_TOP_KEY_ATTEMPT"]=>
-    NULL
-    ["OFF_DRIB_FIFTEEN_TOP_KEY_PCT"]=>
-    NULL
-    ["OFF_DRIB_FIFTEEN_BREAK_RIGHT_MADE"]=>
-    NULL
-    ["OFF_DRIB_FIFTEEN_BREAK_RIGHT_ATTEMPT"]=>
-    NULL
-    ["OFF_DRIB_FIFTEEN_BREAK_RIGHT_PCT"]=>
-    NULL
-    ["OFF_DRIB_COLLEGE_BREAK_LEFT_MADE"]=>
-    NULL
-    ["OFF_DRIB_COLLEGE_BREAK_LEFT_ATTEMPT"]=>
-    NULL
-    ["OFF_DRIB_COLLEGE_BREAK_LEFT_PCT"]=>
-    NULL
-    ["OFF_DRIB_COLLEGE_TOP_KEY_MADE"]=>
-    NULL
-    ["OFF_DRIB_COLLEGE_TOP_KEY_ATTEMPT"]=>
-    NULL
-    ["OFF_DRIB_COLLEGE_TOP_KEY_PCT"]=>
-    NULL
-    ["OFF_DRIB_COLLEGE_BREAK_RIGHT_MADE"]=>
-    NULL
-    ["OFF_DRIB_COLLEGE_BREAK_RIGHT_ATTEMPT"]=>
-    NULL
-    ["OFF_DRIB_COLLEGE_BREAK_RIGHT_PCT"]=>
-    NULL
-    ["ON_MOVE_FIFTEEN_MADE"]=>
-    NULL
-mkruzelka@hp-envy:nba-stats-api$ php test.php
-array(1) {
-  [0]=>
   array(18) {
     ["TEMP_PLAYER_ID"]=>
     NULL
