@@ -37,8 +37,6 @@ $results = $resource->getResultsByPosition('SG');
 
 ### Result Example
 ```php
-
-mkruzelka@hp-envy:nba-stats-api$ php test.php
 array(7) {
   [0]=>
   array(51) {
