@@ -7,3 +7,4 @@
 | [draftcombinedrillresults](https://github.com/michaskruzelka/nba-stats-api/wiki/draftcombinedrillresults) | \<LeagueID\>, \<SeasonYear\> |
 | [draftcombinenonstationaryshooting](https://github.com/michaskruzelka/nba-stats-api/wiki/draftcombinenonstationaryshooting) | \<LeagueID\>, \<SeasonYear\> |
 | [draftcombineplayeranthro](https://github.com/michaskruzelka/nba-stats-api/wiki/draftcombineplayeranthro) | \<LeagueID\>, \<SeasonYear\> |
+| [draftcombinespotshooting](https://github.com/michaskruzelka/nba-stats-api/wiki/draftcombinespotshooting) | \<LeagueID\>, \<SeasonYear\> |
