@@ -13,3 +13,4 @@
 | [commonallplayers](https://github.com/michaskruzelka/nba-stats-api/wiki/commonallplayers) | \<LeagueID\>, \<Season\>, \<IsOnlyCurrentSeason\>|
 | [commonplayerinfo](https://github.com/michaskruzelka/nba-stats-api/wiki/commonplayerinfo) | \<PlayerID\>|
 | [commonplayoffseries](https://github.com/michaskruzelka/nba-stats-api/wiki/commonplayoffseries) | \<LeagueID\>, \<Season\>, [SeriesID]|
+| [commonteamroster](https://github.com/michaskruzelka/nba-stats-api/wiki/commonteamroster) | \<TeamID\>, \<Season\>, [LeagueID]|
